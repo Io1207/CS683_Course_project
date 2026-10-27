@@ -1,0 +1,14 @@
+ChampSim/
+
+champsim_eval/results/base/
+champsim_eval/results/ip_stride/
+champsim_eval/results/spp_l2/
+
+# large traces
+ml_kernels/traces/
+ml_kernels/traces_backup/
+ml_kernels/bin/
+ml_kernels/logs/
+*.champsimtrace.xz
+*.part
+*.log
